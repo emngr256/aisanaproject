@@ -181,6 +181,7 @@ StudyFlow — учебный MVP помощника по учебному стр
 Учебная нагрузка|Оқу жүктемесі|Study time
 Запись сохранится в этом браузере.|Жазба осы браузерде сақталады.|Your entry will be saved in this browser.
 ML-модель анализирует текст прямо в браузере, без интернета и отправки записей.|ML-модель мәтінді интернетсіз, жазбаларды жібермей, браузерде талдайды.|The ML model analyses text in your browser, without internet access or sending entries.
+Анализ текста выполняется прямо в браузере, без интернета и отправки записей.|Мәтінді талдау интернетсіз, жазбаларды жібермей, тікелей браузерде орындалады.|Text analysis runs directly in your browser, without internet access or sending entries.
 Разбираем твою ситуацию…|Жағдайыңды талдап жатырмыз…|Analysing your situation…
 Разобраться в своём состоянии|Күйімді түсіну|Understand how I feel
 Моя неделя|Менің аптам|My week
